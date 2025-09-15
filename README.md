@@ -2,11 +2,11 @@
 
 <img src="docs/images/bytebot-logo.png" width="500" alt="Bytebot Logo">
 
-# Bytebot: Open-Source AI Desktop Agent
+# Bytebot：开源 AI 桌面智能体
 
 <a href="https://trendshift.io/repositories/14624" target="_blank"><img src="https://trendshift.io/api/badge/repositories/14624" alt="bytebot-ai%2Fbytebot | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
-**An AI that has its own computer to complete tasks for you**
+**拥有专属计算机、为您完成任务的人工智能**
 
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/bytebot?referralCode=L9lKXQ)
 
@@ -14,18 +14,26 @@
 [![License](https://img.shields.io/badge/license-Apache%202.0-green.svg)](LICENSE)
 [![Discord](https://img.shields.io/discord/1232768900274585720?color=7289da&label=discord)](https://discord.com/invite/d9ewZkWPTP)
 
-[🌐 Website](https://bytebot.ai) • [📚 Documentation](https://docs.bytebot.ai) • [💬 Discord](https://discord.com/invite/d9ewZkWPTP) • [𝕏 Twitter](https://x.com/bytebot_ai)
+[🌐 官网](https://bytebot.ai) • [📚 文档](https://docs.bytebot.ai) • [💬 Discord](https://discord.com/invite/d9ewZkWPTP) • [𝕏 Twitter](https://x.com/bytebot_ai)
 
-<!-- Keep these links. Translations will automatically update with the README. -->
-[Deutsch](https://zdoc.app/de/bytebot-ai/bytebot) | 
-[Español](https://zdoc.app/es/bytebot-ai/bytebot) | 
-[français](https://zdoc.app/fr/bytebot-ai/bytebot) | 
-[日本語](https://zdoc.app/ja/bytebot-ai/bytebot) | 
-[한국어](https://zdoc.app/ko/bytebot-ai/bytebot) | 
-[Português](https://zdoc.app/pt/bytebot-ai/bytebot) | 
-[Русский](https://zdoc.app/ru/bytebot-ai/bytebot) | 
-[中文](https://zdoc.app/zh/bytebot-ai/bytebot)
 </div>
+
+> [!NOTE]
+> 本仓库旨在提供 [https://docs.bytebot.ai](https://docs.bytebot.ai) 的中文版本，由 [zdoc.app](https://zdoc.app) 提供翻译。
+
+## 如何使用中文文档
+
+```sh
+git clone https://github.com/bytebot-ai/bytebot.git # 克隆本仓库
+
+cd bytebot/docs # 进入 docs 目录
+
+npm i -g mintlify # 全局安装 mintlify (一个文档站工具，类似于 VitePress)
+
+mintlify dev # 启动预览
+
+# 访问：http://localhost:3000 查看中文文档
+```
 
 ---
 
@@ -33,61 +41,61 @@ https://github.com/user-attachments/assets/f271282a-27a3-43f3-9b99-b34007fdd169
 
 https://github.com/user-attachments/assets/72a43cf2-bd87-44c5-a582-e7cbe176f37f
 
-## What is a Desktop Agent?
+## 什么是桌面智能体？
 
-A desktop agent is an AI that has its own computer. Unlike browser-only agents or traditional RPA tools, Bytebot comes with a full virtual desktop where it can:
+桌面智能体是拥有专属计算机的人工智能。与仅限浏览器的智能体或传统 RPA 工具不同，Bytebot 配备完整的虚拟桌面，可执行以下操作：
 
-- Use any application (browsers, email clients, office tools, IDEs)
-- Download and organize files with its own file system
-- Log into websites and applications using password managers
-- Read and process documents, PDFs, and spreadsheets
-- Complete complex multi-step workflows across different programs
+- 使用任意应用程序（浏览器、邮件客户端、办公工具、IDE）
+- 通过自有文件系统下载和组织文件
+- 使用密码管理器登录网站和应用程序
+- 读取和处理文档、PDF 及电子表格
+- 跨不同程序完成复杂的多步骤工作流
 
-Think of it as a virtual employee with their own computer who can see the screen, move the mouse, type on the keyboard, and complete tasks just like a human would.
+将其视为拥有自己电脑的虚拟员工，能够查看屏幕、移动鼠标、键盘输入，并像人类一样完成任务。
 
-## Why Give AI Its Own Computer?
+## 为何赋予 AI 独立计算机？
 
-When AI has access to a complete desktop environment, it unlocks capabilities that aren't possible with browser-only agents or API integrations:
+当 AI 获得完整桌面环境访问权限时，将解锁仅限浏览器代理或 API 集成无法实现的能力：
 
-### Complete Task Autonomy
+### 完整任务自主性
 
-Give Bytebot a task like "Download all invoices from our vendor portals and organize them into a folder" and it will:
+向 Bytebot 下达诸如"从供应商门户下载所有发票并整理至文件夹"的任务时，它将：
 
-- Open the browser
-- Navigate to each portal
-- Handle authentication (including 2FA via password managers)
-- Download the files to its local file system
-- Organize them into a folder
+- 打开浏览器
+- 导航至各个门户
+- 处理身份验证（包括通过密码管理器进行双重认证）
+- 将文件下载至本地文件系统
+- 将其整理到文件夹中
 
-### Process Documents
+### 处理文档
 
-Upload files directly to Bytebot's desktop and it can:
+直接将文件上传至 Bytebot 桌面，它能够：
 
-- Read entire PDFs into its context
-- Extract data from complex documents
-- Cross-reference information across multiple files
-- Create new documents based on analysis
-- Handle formats that APIs can't access
+- 将完整 PDF 读入上下文
+- 从复杂文档中提取数据
+- 跨多个文件交叉引用信息
+- 基于分析创建新文档
+- 处理 API 无法访问的格式
 
-### Use Real Applications
+### 使用真实应用程序
 
-Bytebot isn't limited to web interfaces. It can:
+Bytebot 不仅限于 Web 界面。它可以：
 
-- Use desktop applications like text editors, VS Code, or email clients
-- Run scripts and command-line tools
-- Install new software as needed
-- Configure applications for specific workflows
+- 使用文本编辑器、VS Code 或电子邮件客户端等桌面应用程序
+- 运行脚本和命令行工具
+- 按需安装新软件
+- 为特定工作流配置应用程序
 
-## Quick Start
+## 快速开始
 
-### Deploy in 2 Minutes
+### 两分钟快速部署
 
-**Option 1: Railway (Easiest)**
+**选项一：Railway（最简易）**
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/bytebot?referralCode=L9lKXQ)
 
-Just click and add your AI provider API key.
+只需点击并添加您的 AI 提供商 API 密钥。
 
-**Option 2: Docker Compose**
+**选项 2：Docker Compose**
 
 ```bash
 git clone https://github.com/bytebot-ai/bytebot.git
@@ -103,29 +111,29 @@ docker-compose -f docker/docker-compose.yml up -d
 # Open http://localhost:9992
 ```
 
-[Full deployment guide →](https://docs.bytebot.ai/quickstart)
+[完整部署指南 →](https://docs.bytebot.ai/quickstart)
 
-## How It Works
+## 工作原理
 
-Bytebot consists of four integrated components:
+Bytebot 由四个集成组件组成：
 
-1. **Virtual Desktop**: A complete Ubuntu Linux environment with pre-installed applications
-2. **AI Agent**: Understands your tasks and controls the desktop to complete them
-3. **Task Interface**: Web UI where you create tasks and watch Bytebot work
-4. **APIs**: REST endpoints for programmatic task creation and desktop control
+1. **虚拟桌面**：完整的 Ubuntu Linux 环境，预装应用程序
+2. **AI 代理**：理解您的任务并控制桌面来完成它们
+3. **任务界面**：Web 用户界面，您可在此创建任务并观看 Bytebot 工作
+4. **API**：用于编程方式创建任务和控制桌面的 REST 端点
 
-### Key Features
+### 核心特性
 
-- **Natural Language Tasks**: Just describe what you need done
-- **File Uploads**: Drop files onto tasks for Bytebot to process
-- **Live Desktop View**: Watch Bytebot work in real-time
-- **Takeover Mode**: Take control when you need to help or configure something
-- **Password Manager Support**: Install 1Password, Bitwarden, etc. for automatic authentication
-- **Persistent Environment**: Install programs and they stay available for future tasks
+- **自然语言任务**：只需描述您需要完成的内容
+- **文件上传**：将文件拖放到任务中供 Bytebot 处理
+- **实时桌面视图**：实时观看 Bytebot 工作
+- **接管模式**：在需要帮助或配置时接管控制
+- **密码管理器支持**：安装 1Password、Bitwarden 等以实现自动认证
+- **持久化环境**：安装程序后，它们将在未来任务中保持可用
 
-## Example Tasks
+## 示例任务
 
-### Basic Examples
+### 基础示例
 
 ```
 "Go to Wikipedia and create a summary of quantum computing"
@@ -133,7 +141,7 @@ Bytebot consists of four integrated components:
 "Take screenshots of the top 5 news websites"
 ```
 
-### Document Processing
+### 文档处理
 
 ```
 "Read the uploaded contracts.pdf and extract all payment terms and deadlines"
@@ -141,7 +149,7 @@ Bytebot consists of four integrated components:
 "Download and analyze the latest financial report and answer: What were the key risks mentioned?"
 ```
 
-### Multi-Application Workflows
+### 多应用工作流
 
 ```
 "Download last month's bank statements from our three banks and consolidate them"
@@ -149,9 +157,9 @@ Bytebot consists of four integrated components:
 "Log into our CRM, export the customer list, and update records in the ERP system"
 ```
 
-## Programmatic Control
+## 编程控制
 
-### Create Tasks via API
+### 通过 API 创建任务
 
 ```python
 import requests
@@ -169,7 +177,7 @@ response = requests.post('http://localhost:9991/tasks',
 )
 ```
 
-### Direct Desktop Control
+### 直接桌面控制
 
 ```bash
 # Take a screenshot
@@ -183,81 +191,81 @@ curl -X POST http://localhost:9990/computer-use \
   -d '{"action": "click_mouse", "coordinate": [500, 300]}'
 ```
 
-[Full API documentation →](https://docs.bytebot.ai/api-reference/introduction)
+[完整 API 文档 →](https://docs.bytebot.ai/api-reference/introduction)
 
-## Setting Up Your Desktop Agent
+## 设置您的桌面代理
 
-### 1. Deploy Bytebot
+### 1. 部署 Bytebot
 
-Use one of the deployment methods above to get Bytebot running.
+使用上述任一部署方法运行 Bytebot。
 
-### 2. Configure the Desktop
+### 2. 配置桌面
 
-Use the Desktop tab in the UI to:
+使用 UI 中的桌面选项卡来：
 
-- Install additional programs you need
-- Set up password managers for authentication
-- Configure applications with your preferences
-- Log into websites you want Bytebot to access
+- 安装您需要的其他程序
+- 设置用于身份验证的密码管理器
+- 根据您的偏好配置应用程序
+- 登录您希望 Bytebot 访问的网站
 
-### 3. Start Giving Tasks
+### 3. 开始下达任务
 
-Create tasks in natural language and watch Bytebot complete them using the configured desktop.
+用自然语言创建任务，并观察 Bytebot 使用配置好的桌面完成任务。
 
-## Use Cases
+## 使用场景
 
-### Business Process Automation
+### 业务流程自动化
 
-- Invoice processing and data extraction
-- Multi-system data synchronization
-- Report generation from multiple sources
-- Compliance checking across platforms
+- 发票处理和数据提取
+- 多系统数据同步
+- 从多个来源生成报告
+- 跨平台合规性检查
 
-### Development & Testing
+### 开发与测试
 
-- Automated UI testing
-- Cross-browser compatibility checks
-- Documentation generation with screenshots
-- Code deployment verification
+- 自动化 UI 测试
+- 跨浏览器兼容性检查
+- 带截图的文档生成
+- 代码部署验证
 
-### Research & Analysis
+### 研究与分析
 
-- Competitive analysis across websites
-- Data gathering from multiple sources
-- Document analysis and summarization
-- Market research compilation
+- 跨网站竞争分析
+- 从多个来源收集数据
+- 文档分析与摘要
+- 市场研究汇编
 
-## Architecture
+## 系统架构
 
-Bytebot is built with:
+Bytebot 构建于：
 
-- **Desktop**: Ubuntu 22.04 with XFCE, Firefox, VS Code, and other tools
-- **Agent**: NestJS service that coordinates AI and desktop actions
-- **UI**: Next.js application for task management
-- **AI Support**: Works with Anthropic Claude, OpenAI GPT, Google Gemini
-- **Deployment**: Docker containers for easy self-hosting
+- **桌面端**：Ubuntu 22.04，配备 XFCE、Firefox、VS Code 及其他工具
+- **代理端**：协调 AI 和桌面操作的 NestJS 服务
+- **UI 界面**：用于任务管理的 Next.js 应用程序
+- **AI 支持**：兼容 Anthropic Claude、OpenAI GPT、Google Gemini
+- **部署方式**：Docker 容器，便于自托管
 
-## Why Self-Host?
+## 为何选择自托管？
 
-- **Data Privacy**: Everything runs on your infrastructure
-- **Full Control**: Customize the desktop environment as needed
-- **No Limits**: Use your own AI API keys without platform restrictions
-- **Flexibility**: Install any software, access any systems
+- **数据隐私**：所有操作均在您的基础设施上运行
+- **完全控制**：根据需要自定义桌面环境
+- **无限制**：使用您自己的 AI API 密钥，不受平台限制
+- **灵活性**：安装任意软件，访问任何系统
 
-## Advanced Features
+## 高级功能
 
-### Multiple AI Providers
+### 多 AI 供应商支持
 
-Use any AI provider through our [LiteLLM integration](https://docs.bytebot.ai/deployment/litellm):
+通过我们的[LiteLLM 集成](https://docs.bytebot.ai/deployment/litellm)使用任意 AI 供应商：
 
 - Azure OpenAI
 - AWS Bedrock
-- Local models via Ollama
-- 100+ other providers
+- 通过 Ollama 使用本地模型
+- 100+ 其他供应商
 
-### Enterprise Deployment
+### 企业级部署
 
-Deploy on Kubernetes with Helm:
+使用 Helm 在 Kubernetes 上部署：
 
 ```bash
 # Clone the repository
@@ -269,42 +277,42 @@ helm install bytebot ./helm \
   --set agent.env.ANTHROPIC_API_KEY=sk-ant-...
 ```
 
-[Enterprise deployment guide →](https://docs.bytebot.ai/deployment/helm)
+[企业部署指南 →](https://docs.bytebot.ai/deployment/helm)
 
-## Community & Support
+## 社区与支持
 
-- **Discord**: [Join our community](https://discord.com/invite/d9ewZkWPTP) for help and discussions
-- **Documentation**: Comprehensive guides at [docs.bytebot.ai](https://docs.bytebot.ai)
-- **GitHub Issues**: Report bugs and request features
+- **Discord**：[加入我们的社区](https://discord.com/invite/d9ewZkWPTP)获取帮助和参与讨论
+- **文档**：完整的指南请访问[docs.bytebot.ai](https://docs.bytebot.ai)
+- **GitHub Issues**：报告错误和请求功能
 
-## Contributing
+## 参与贡献
 
-We welcome contributions! Whether it's:
+我们欢迎贡献！无论是：
 
-- 🐛 Bug fixes
-- ✨ New features
-- 📚 Documentation improvements
-- 🌐 Translations
+- 🐛 错误修复
+- ✨ 新功能
+- 📚 文档改进
+- 🌐 翻译
 
-Please:
+请：
 
-1. Check existing [issues](https://github.com/bytebot-ai/bytebot/issues) first
-2. Open an issue to discuss major changes
-3. Submit PRs with clear descriptions
-4. Join our [Discord](https://discord.com/invite/d9ewZkWPTP) to discuss ideas
+1. 首先查看现有的[问题](https://github.com/bytebot-ai/bytebot/issues)
+2. 提交 issue 讨论重大变更
+3. 提交带有清晰描述的 PR
+4. 加入我们的[Discord](https://discord.com/invite/d9ewZkWPTP)讨论想法
 
-## License
+## 许可协议
 
-Bytebot is open source under the Apache 2.0 license.
+Bytebot 采用 Apache 2.0 许可证开源。
 
 ---
 
 <div align="center">
 
-**Give your AI its own computer. See what it can do.**
+**为您的 AI 配备专属计算机。探索其无限可能。**
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/bytebot?referralCode=L9lKXQ)
+[![在 Railway 上部署](https://railway.com/button.svg)](https://railway.com/deploy/bytebot?referralCode=L9lKXQ)
 
-<sub>Built by [Tantl Labs](https://tantl.com) and the open source community</sub>
+<sub>由 [Tantl Labs](https://tantl.com) 和开源社区构建</sub>
 
 </div>
